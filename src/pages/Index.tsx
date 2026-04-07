@@ -26,7 +26,7 @@ const Index = () => {
   return (
     <div className="min-h-screen bg-background">
       <DashboardSidebar />
-      <div className="lg:ml-64">
+      <div className="lg:ml-[272px]">
         <TopSearchBar />
         <main className="p-6">
           <div className="mb-6">
