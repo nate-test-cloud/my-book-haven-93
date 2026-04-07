@@ -1,16 +1,49 @@
-// Update this page (the content is just a fallback if you fail to update the page)
+import DashboardSidebar from "@/components/DashboardSidebar";
+import TopSearchBar from "@/components/TopSearchBar";
+import BookCard from "@/components/BookCard";
 
-// IMPORTANT: Fully REPLACE this with your own code
-const PlaceholderIndex = () => {
-  // PLACEHOLDER: Replace this entire return statement with the user's app.
-  // The inline background color is intentionally not part of the design system.
+import bookGatsby from "@/assets/book-gatsby.jpg";
+import book1984 from "@/assets/book-1984.jpg";
+import bookMockingbird from "@/assets/book-mockingbird.jpg";
+import bookPride from "@/assets/book-pride.jpg";
+import bookHobbit from "@/assets/book-hobbit.jpg";
+import bookDune from "@/assets/book-dune.jpg";
+import bookAlchemist from "@/assets/book-alchemist.jpg";
+import bookBrave from "@/assets/book-brave.jpg";
+
+const books = [
+  { cover: bookGatsby, title: "The Great Gatsby", author: "F. Scott Fitzgerald", rating: 4 },
+  { cover: book1984, title: "1984", author: "George Orwell", rating: 5 },
+  { cover: bookMockingbird, title: "To Kill a Mockingbird", author: "Harper Lee", rating: 5 },
+  { cover: bookPride, title: "Pride and Prejudice", author: "Jane Austen", rating: 4 },
+  { cover: bookHobbit, title: "The Hobbit", author: "J.R.R. Tolkien", rating: 5 },
+  { cover: bookDune, title: "Dune", author: "Frank Herbert", rating: 4 },
+  { cover: bookAlchemist, title: "The Alchemist", author: "Paulo Coelho", rating: 4 },
+  { cover: bookBrave, title: "Brave New World", author: "Aldous Huxley", rating: 3 },
+];
+
+const Index = () => {
   return (
-    <div className="flex min-h-screen items-center justify-center" style={{ backgroundColor: '#fcfbf8' }}>
-      <img data-lovable-blank-page-placeholder="REMOVE_THIS" src="/placeholder.svg" alt="Your app will live here!" />
+    <div className="min-h-screen bg-background">
+      <DashboardSidebar />
+      <div className="lg:ml-64">
+        <TopSearchBar />
+        <main className="p-6">
+          <div className="mb-6">
+            <h1 className="text-2xl font-bold text-foreground">For You</h1>
+            <p className="text-sm text-muted-foreground mt-1">
+              Recommended based on your reading history
+            </p>
+          </div>
+          <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 xl:grid-cols-5 2xl:grid-cols-6 gap-5">
+            {books.map((book) => (
+              <BookCard key={book.title} {...book} />
+            ))}
+          </div>
+        </main>
+      </div>
     </div>
   );
 };
-
-const Index = PlaceholderIndex;
 
 export default Index;
