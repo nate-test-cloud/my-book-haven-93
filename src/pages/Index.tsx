@@ -36,9 +36,15 @@ const Index = () => {
       <div className="lg:ml-[272px] relative z-10">
         <TopSearchBar />
         <main className="p-6">
-          <div className="mb-6">
-            <h1 className="text-3xl font-bold text-foreground font-serif">For You</h1>
-            <p className="text-sm text-muted-foreground mt-1">
+          <div className="mb-2">
+            <h1 className="text-2xl font-bold text-foreground font-serif">Dashboard</h1>
+            <p className="text-sm text-muted-foreground mt-0.5">
+              Welcome back, John 👋
+            </p>
+          </div>
+          <div className="mb-6 mt-6">
+            <h2 className="text-lg font-semibold text-foreground">For You</h2>
+            <p className="text-xs text-muted-foreground mt-0.5">
               Recommended based on your reading history
             </p>
           </div>

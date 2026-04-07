@@ -57,14 +57,14 @@ const DashboardSidebar = () => {
             key={item.label}
             className={`group w-full flex items-center gap-3 px-3 py-2.5 rounded-xl text-[13px] font-medium transition-all duration-200 relative ${
               item.active
-                ? "bg-primary text-primary-foreground shadow-md shadow-primary/25"
+                ? "text-primary font-semibold"
                 : "text-muted-foreground hover:bg-secondary hover:text-foreground"
             }`}
           >
             <div
               className={`flex items-center justify-center h-8 w-8 rounded-lg transition-all duration-200 ${
                 item.active
-                  ? "bg-primary-foreground/15"
+                  ? "bg-primary/10"
                   : "bg-transparent group-hover:bg-primary/10"
               }`}
             >
@@ -100,20 +100,6 @@ const DashboardSidebar = () => {
         ))}
       </nav>
 
-      {/* User Profile */}
-      <div className="p-4">
-        <Separator className="mb-4" />
-        <div className="flex items-center gap-3 px-2 py-2 rounded-xl hover:bg-secondary transition-colors duration-200 cursor-pointer group">
-          <div className="h-10 w-10 rounded-xl bg-primary/10 flex items-center justify-center text-sm font-bold text-primary ring-2 ring-primary/20">
-            JD
-          </div>
-          <div className="flex-1 min-w-0">
-            <p className="text-sm font-semibold text-foreground truncate">John Doe</p>
-            <p className="text-[11px] text-muted-foreground truncate">john@email.com</p>
-          </div>
-          <ChevronRight className="h-4 w-4 text-muted-foreground opacity-0 group-hover:opacity-70 transition-opacity duration-200" />
-        </div>
-      </div>
     </aside>
   );
 };
