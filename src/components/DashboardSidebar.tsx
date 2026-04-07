@@ -38,9 +38,6 @@ const DashboardSidebar = () => {
             <span className="font-bold text-lg text-foreground tracking-tight leading-none">
               BookShelf
             </span>
-            <p className="text-[11px] text-muted-foreground mt-0.5 tracking-wide">
-              Library Manager
-            </p>
           </div>
         </div>
       </div>
@@ -57,14 +54,14 @@ const DashboardSidebar = () => {
             key={item.label}
             className={`group w-full flex items-center gap-3 px-3 py-2.5 rounded-xl text-[13px] font-medium transition-all duration-200 relative ${
               item.active
-                ? "text-primary font-semibold"
+                ? "bg-primary text-primary-foreground shadow-md shadow-primary/25"
                 : "text-muted-foreground hover:bg-secondary hover:text-foreground"
             }`}
           >
             <div
               className={`flex items-center justify-center h-8 w-8 rounded-lg transition-all duration-200 ${
                 item.active
-                  ? "bg-primary/10"
+                  ? "bg-primary-foreground/15"
                   : "bg-transparent group-hover:bg-primary/10"
               }`}
             >
