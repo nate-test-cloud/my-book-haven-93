@@ -25,29 +25,22 @@ const books = [
 
 const Index = () => {
   return (
-    <div className="min-h-screen bg-background">
+    <div className="min-h-screen bg-background relative">
+      {/* Background image with low opacity */}
+      <img
+        src={bookstoreBanner}
+        alt=""
+        className="fixed inset-0 w-full h-full object-cover opacity-[0.07] pointer-events-none z-0"
+      />
       <DashboardSidebar />
-      <div className="lg:ml-[272px]">
+      <div className="lg:ml-[272px] relative z-10">
         <TopSearchBar />
         <main className="p-6">
-          {/* Banner */}
-          <div className="relative rounded-2xl overflow-hidden mb-8 h-44">
-            <img
-              src={bookstoreBanner}
-              alt="Bookstore"
-              width={1280}
-              height={512}
-              className="w-full h-full object-cover"
-            />
-            <div className="absolute inset-0 bg-foreground/30" />
-            <div className="absolute inset-0 flex flex-col justify-center px-8">
-              <h1 className="text-3xl font-bold text-primary-foreground font-serif drop-shadow-lg">
-                For You
-              </h1>
-              <p className="text-sm text-primary-foreground/80 mt-1 drop-shadow">
-                Recommended based on your reading history
-              </p>
-            </div>
+          <div className="mb-6">
+            <h1 className="text-3xl font-bold text-foreground font-serif">For You</h1>
+            <p className="text-sm text-muted-foreground mt-1">
+              Recommended based on your reading history
+            </p>
           </div>
           <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 xl:grid-cols-5 2xl:grid-cols-6 gap-5">
             {books.map((book) => (
