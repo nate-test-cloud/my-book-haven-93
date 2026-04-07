@@ -8,10 +8,10 @@ const TopSearchBar = () => {
         <input
           type="text"
           placeholder="Search books by name, author, or category..."
-          className="w-full pl-10 pr-4 py-2.5 rounded-xl bg-secondary border-none text-sm text-foreground placeholder:text-muted-foreground focus:outline-none focus:ring-2 focus:ring-primary/30 transition-shadow"
+          className="w-full pl-10 pr-4 py-2.5 rounded-xl bg-secondary border-none text-sm text-foreground placeholder:text-muted-foreground focus:outline-none focus:ring-2 focus:ring-primary/30 focus:bg-card transition-all duration-300"
         />
       </div>
-      <button className="relative h-10 w-10 rounded-xl bg-secondary flex items-center justify-center hover:bg-muted transition-colors">
+      <button className="relative h-10 w-10 rounded-xl bg-secondary flex items-center justify-center hover:bg-muted hover:scale-105 active:scale-95 transition-all duration-300">
         <Bell className="h-[18px] w-[18px] text-muted-foreground" />
         <span className="absolute top-2 right-2 h-2 w-2 rounded-full bg-primary" />
       </button>

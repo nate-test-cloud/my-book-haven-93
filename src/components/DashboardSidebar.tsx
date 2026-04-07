@@ -39,13 +39,13 @@ const DashboardSidebar = () => {
         {mainItems.map((item) => (
           <button
             key={item.label}
-            className={`w-full flex items-center gap-3 px-4 py-2.5 rounded-xl text-sm transition-colors ${
+            className={`w-full flex items-center gap-3 px-4 py-2.5 rounded-xl text-sm transition-all duration-300 ${
               item.active
                 ? "sidebar-item-active"
-                : "text-muted-foreground hover:bg-secondary hover:text-foreground"
+                : "text-muted-foreground hover:bg-secondary hover:text-foreground hover:translate-x-1"
             }`}
           >
-            <item.icon className="h-[18px] w-[18px]" />
+            <item.icon className="h-[18px] w-[18px] transition-transform duration-300 group-hover:scale-110" />
             <span>{item.label}</span>
           </button>
         ))}
@@ -59,7 +59,7 @@ const DashboardSidebar = () => {
         {toolItems.map((item) => (
           <button
             key={item.label}
-            className="w-full flex items-center gap-3 px-4 py-2.5 rounded-xl text-sm text-muted-foreground hover:bg-secondary hover:text-foreground transition-colors"
+            className="w-full flex items-center gap-3 px-4 py-2.5 rounded-xl text-sm text-muted-foreground hover:bg-secondary hover:text-foreground hover:translate-x-1 transition-all duration-300"
           >
             <item.icon className="h-[18px] w-[18px]" />
             <span>{item.label}</span>
