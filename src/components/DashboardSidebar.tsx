@@ -101,7 +101,6 @@ const DashboardSidebar = () => {
       </nav>
 
     </aside>
-    </aside>
   );
 };
 
