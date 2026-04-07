@@ -8,7 +8,7 @@ const TopSearchBar = () => {
         <input
           type="text"
           placeholder="Search books by name, author, or category..."
-          className="w-full pl-10 pr-4 py-2.5 rounded-xl bg-primary/[0.06] border border-primary/15 text-sm text-foreground placeholder:text-muted-foreground focus:outline-none focus:ring-2 focus:ring-primary/20 focus:border-primary/30 focus:bg-card transition-all duration-300"
+          className="w-full pl-10 pr-4 py-2.5 rounded-xl bg-card border-none text-sm text-foreground placeholder:text-muted-foreground focus:outline-none focus:shadow-lg focus:shadow-primary/10 transition-all duration-300 shadow-sm"
         />
       </div>
       <button className="relative h-10 w-10 rounded-xl bg-primary/[0.06] border border-primary/15 flex items-center justify-center hover:bg-primary hover:text-primary-foreground hover:border-primary hover:shadow-md hover:shadow-primary/20 active:scale-95 transition-all duration-300 group">
